@@ -1,7 +1,7 @@
 /* عامل الخدمة لنسخة 3D.
    مخزنان: مخزن الصفحة (يتغيّر مع كل بناء)، ومخزن الملفات الثقيلة — المجسمات والأصوات — وهو ثابت بين الإصدارات
    حتى لا يُعاد تنزيلها مع كل تحديث. الصفحة تُفتح فورًا من المخزن ثم تُحدَّث في الخلفية. */
-const C='myr-2839a8144a',A='myra-1',F=["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","models/a_idle.glb","models/a_wave.glb","models/adel.glb","models/beige.glb","models/beret.glb","models/karim.glb","models/remy.glb","sfx/crowd.mp3","sfx/roar.mp3"];
+const C='myr-28a1466f22',A='myra-1',F=["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","models/a_idle.glb","models/a_wave.glb","models/adel.glb","models/beige.glb","models/beret.glb","models/karim.glb","models/remy.glb","sfx/crowd.mp3","sfx/roar.mp3"];
 const isA=p=>/\/(models|voice|sfx|icons|intro)\/[^/]+$/.test(p);
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F.slice(0,3))));});
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{const ks=await caches.keys(),a=await caches.open(A);
